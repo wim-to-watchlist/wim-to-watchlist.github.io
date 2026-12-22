@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Privacy policy
 
-_Last updated: 2026-12-21_
+_Last updated: 2026-12-22_
 
 Watchlist is an unofficial client for [Simkl](https://simkl.com). It has no analytics, advertising or third-party crash reporting.
 
@@ -15,17 +15,19 @@ Watchlist is an unofficial client for [Simkl](https://simkl.com). It has no anal
 - **Simkl's data files (data.simkl.in).** Trending lists and release calendars are downloaded as public files. Nothing about you is sent with them: your access token only goes to api.simkl.com.
 - **TMDB (api.themoviedb.org), only with your own TMDB token.** In *Settings › Cast and crew* you can enter a free API Read Access Token from [TMDB](https://www.themoviedb.org/). The app then asks TMDB for the cast and crew of a title when you open its details page, for a person's page when you open it, and for people matching what you type in Search, sending your token, the title's or person's TMDB ID or your search words, and your phone's language. Nothing about your Simkl account or library is sent. Without a token the app never contacts TMDB. TMDB's [privacy policy](https://www.themoviedb.org/privacy-policy) applies.
 - **Images (wsrv.nl).** Posters, backgrounds, avatars, cast photos and trailer thumbnails are loaded through the wsrv.nl image proxy that Simkl asks apps to use (cast photos come from TMDB's image server, image.tmdb.org, and trailer thumbnails from YouTube's, img.youtube.com; only the proxy contacts those). The proxy sees which image is requested and your IP address.
+- **Google Play, for Watchlist Plus.** The app asks the Google Play app on your phone what Plus costs and whether you bought it, and opens Google Play's own screen when you buy it. Nothing about your Simkl account or library is sent.
 - **Links you open** (trailers on YouTube, IMDb, TMDB, MyAnimeList and others) open in your browser or the matching app, under their own privacy policies.
 
 ## What the app stores on your device
 
 - Your Simkl access and refresh tokens, your TMDB token if you entered one, and your settings (theme, bottom bar, content types, library options, notifications).
+- Whether you have Watchlist Plus.
 - A copy of your library, your Simkl profile (name, avatar, …), show details and episode lists, so the app opens fast, works offline and asks Simkl for less.
 - Which episodes and movies it already notified you about, and the upcoming episodes of shows you're watching and releases of movies you plan to watch (so it can still notify you if a check runs late).
 - An HTTP and image cache.
 - If the app crashes: the error's stack trace with the app version and phone model, shown to you the next time the app opens so you can copy it. It is deleted after it is shown and never sent anywhere.
 
-Only your settings (theme, bottom bar, content types, library options and whether you hid the card that offers a TMDB token) are included in Android's own backup to your Google account, if you turned that on, and in a transfer to a new phone, so they come back after a reset or on a new phone. Nothing else above is: not your tokens (you sign in again on a new phone), not your TMDB token (you enter it again), not the library copy (downloaded again after signing in), not the notification setting (it needs the permission again on a new phone). Signing out deletes your Simkl tokens, the library copy, the profile, the episode lists, the HTTP cache, the saved pictures (posters, avatars, cast photos) and the record of which episodes and movies you were notified about, and the app signs out by itself when Simkl no longer accepts your sign-in (not used for about six months, or Watchlist removed from your connected apps on simkl.com). Your settings and your TMDB token are not part of the Simkl account and stay on the phone after signing out; you can remove the token in *Settings › Cast and crew*. Uninstalling the app deletes everything.
+Only your settings (theme, bottom bar, content types, library options, whether you hid the card that offers a TMDB token and whether you bought the app when it was still a paid app) are included in Android's own backup to your Google account, if you turned that on, and in a transfer to a new phone, so they come back after a reset or on a new phone. Nothing else above is: not your tokens (you sign in again on a new phone), not your TMDB token (you enter it again), not the library copy (downloaded again after signing in), not the notification setting (it needs the permission again on a new phone). Signing out deletes your Simkl tokens, the library copy, the profile, the episode lists, the HTTP cache, the saved pictures (posters, avatars, cast photos) and the record of which episodes and movies you were notified about, and the app signs out by itself when Simkl no longer accepts your sign-in (not used for about six months, or Watchlist removed from your connected apps on simkl.com). Your settings and your TMDB token are not part of the Simkl account and stay on the phone after signing out; you can remove the token in *Settings › Cast and crew*. Uninstalling the app deletes everything.
 
 ## Background activity
 
@@ -33,11 +35,12 @@ Only when you turn on notifications for new episodes and releases: about every 4
 
 ## Payment
 
-The app is bought once on Google Play, under [Google's terms and privacy policy](https://policies.google.com/privacy). The app has no subscription and no in-app purchases, never sees your payment details and never contacts Google Play to check a purchase.
+The app is free. Watchlist Plus is a one-time purchase that Google Play handles, under [Google's terms and privacy policy](https://policies.google.com/privacy). There is no subscription. The app only learns from Google Play whether Plus was bought and never sees your payment details. If you bought the app when it was still a paid app, you have Plus and the app doesn't ask Google Play about it.
 
 ## Permissions
 
 - **Internet** and **network state**: to talk to Simkl (and TMDB, if you added a token).
+- **Google Play billing**: to buy Watchlist Plus.
 - **Notifications** (Android 13+, optional): for notifications about new episodes and movie releases.
 - **Run at startup**, **wake lock** and **foreground service**: added by Android's WorkManager library, which runs the scheduled checks (new episodes and movie releases) and keeps them scheduled after the phone restarts.
 
