@@ -27,7 +27,7 @@ Watchlist is an unofficial client for [Simkl](https://simkl.com). It has no anal
 - An HTTP and image cache.
 - If the app crashes: the error's stack trace with the app version and phone model, shown to you the next time the app opens so you can copy it. It is deleted after it is shown and never sent anywhere.
 
-Only your settings (theme, bottom bar, content types, library options, whether you hid the card that offers a TMDB token and whether you bought the app when it was still a paid app) are included in Android's own backup to your Google account, if you turned that on, and in a transfer to a new phone, so they come back after a reset or on a new phone. Nothing else above is: not your tokens (you sign in again on a new phone), not your TMDB token (you enter it again), not the library copy (downloaded again after signing in), not the notification setting (it needs the permission again on a new phone). Signing out deletes your Simkl tokens, the library copy, the profile, the episode lists, the HTTP cache, the saved pictures (posters, avatars, cast photos) and the record of which episodes and movies you were notified about, and the app signs out by itself when Simkl no longer accepts your sign-in (not used for about six months, or Watchlist removed from your connected apps on simkl.com). Your settings and your TMDB token are not part of the Simkl account and stay on the phone after signing out; you can remove the token in *Settings › Cast and crew*. Uninstalling the app deletes everything.
+Only your settings (theme, bottom bar, content types, library options and whether you hid the card that offers a TMDB token) are included in Android's own backup to your Google account, if you turned that on, and in a transfer to a new phone, so they come back after a reset or on a new phone. Nothing else above is: not your tokens (you sign in again on a new phone), not your TMDB token (you enter it again), not the library copy (downloaded again after signing in), not the notification setting (it needs the permission again on a new phone). Signing out deletes your Simkl tokens, the library copy, the profile, the episode lists, the HTTP cache, the saved pictures (posters, avatars, cast photos) and the record of which episodes and movies you were notified about, and the app signs out by itself when Simkl no longer accepts your sign-in (not used for about six months, or Watchlist removed from your connected apps on simkl.com). Your settings and your TMDB token are not part of the Simkl account and stay on the phone after signing out; you can remove the token in *Settings › Cast and crew*. Uninstalling the app deletes everything.
 
 ## Background activity
 
@@ -35,7 +35,7 @@ Only when you turn on notifications for new episodes and releases: about every 4
 
 ## Payment
 
-The app is free. Watchlist Plus is a one-time purchase that Google Play handles, under [Google's terms and privacy policy](https://policies.google.com/privacy). There is no subscription. The app only learns from Google Play whether Plus was bought and never sees your payment details. If you bought the app when it was still a paid app, you have Plus and the app doesn't ask Google Play about it.
+The app is free. Watchlist Plus is a one-time purchase that Google Play handles, under [Google's terms and privacy policy](https://policies.google.com/privacy). There is no subscription. The app only learns from Google Play whether Plus was bought and never sees your payment details.
 
 ## Permissions
 
