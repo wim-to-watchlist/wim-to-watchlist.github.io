@@ -5,9 +5,9 @@ permalink: /privacy/
 
 # Privacy policy
 
-_Last updated: 2026-12-22_
+_Last updated: 2026-12-29_
 
-Watchlist is an unofficial client for [Simkl](https://simkl.com). It has no analytics, advertising or third-party crash reporting.
+Watchlist is an unofficial client for [Simkl](https://simkl.com). The app itself has no analytics, advertising or third-party crash reporting.
 
 ## What the app sends, and to whom
 
@@ -15,7 +15,7 @@ Watchlist is an unofficial client for [Simkl](https://simkl.com). It has no anal
 - **Simkl's data files (data.simkl.in).** Trending lists and release calendars are downloaded as public files. Nothing about you is sent with them: your access token only goes to api.simkl.com.
 - **TMDB (api.themoviedb.org), only with your own TMDB token.** In *Settings › Cast and crew* you can enter a free API Read Access Token from [TMDB](https://www.themoviedb.org/). The app then asks TMDB for the cast and crew of a title when you open its details page, for a person's page when you open it, and for people matching what you type in Search, sending your token, the title's or person's TMDB ID or your search words, and your phone's language. Nothing about your Simkl account or library is sent. Without a token the app never contacts TMDB. TMDB's [privacy policy](https://www.themoviedb.org/privacy-policy) applies.
 - **Images (wsrv.nl).** Posters, backgrounds, avatars, cast photos and trailer thumbnails are loaded through the wsrv.nl image proxy that Simkl asks apps to use (cast photos come from TMDB's image server, image.tmdb.org, and trailer thumbnails from YouTube's, img.youtube.com; only the proxy contacts those). The proxy sees which image is requested and your IP address.
-- **Google Play, for Watchlist Plus.** The app asks the Google Play app on your phone what Plus costs and whether you bought it, and opens Google Play's own screen when you buy it. Nothing about your Simkl account or library is sent.
+- **Google Play, for Watchlist Plus.** The app asks the Google Play app on your phone what Plus costs and whether you bought it, and opens Google Play's own screen when you buy it. Nothing about your Simkl account or library is sent. Google's purchase library, which is part of the app, also sends Google technical diagnostics about itself, such as your phone's model, Android version, country, mobile network and connection type. It can do that while the app is closed.
 - **Links you open** (trailers on YouTube, IMDb, TMDB, MyAnimeList and others) open in your browser or the matching app, under their own privacy policies.
 
 ## What the app stores on your device
@@ -31,7 +31,7 @@ Only your settings (theme, bottom bar, content types, library options and whethe
 
 ## Background activity
 
-Only when you turn on notifications for new episodes and releases: about every 4 hours, with a network connection, the app downloads Simkl's public calendar files (episodes, and movie releases when movies are on) and compares them with your library as last synced. For each new episode or movie it announces, it downloads that title's poster (and a show's backdrop) picture (through wsrv.nl, as everywhere in the app) to show in the notification. It does not call Simkl's API or TMDB in the background.
+Only when you turn on notifications for new episodes and releases: about every 4 hours, with a network connection, the app downloads Simkl's public calendar files (episodes, and movie releases when movies are on) and compares them with your library as last synced. For each new episode or movie it announces, it downloads that title's poster (and a show's backdrop) picture (through wsrv.nl, as everywhere in the app) to show in the notification. It does not call Simkl's API or TMDB in the background. Google's purchase library may send its own diagnostics (see "Google Play" above).
 
 ## Payment
 
